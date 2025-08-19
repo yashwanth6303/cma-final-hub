@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMA Final Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span>CMA Final Hub</span>
+    <span id="toggle-theme">🌙</span>
+  </nav>
+  <main>
+    <section class="dashboard">
+      <h1>Welcome to CMA Final Preparation!</h1>
+      <div class="counter-row">
+        <div class="counter-box"><div class="counter" id="days">0</div><span>Days</span></div>
+        <div class="counter-box"><div class="counter" id="hours">0</div><span>Hours</span></div>
+        <div class="counter-box"><div class="counter" id="minutes">0</div><span>Minutes</span></div>
+      </div>
+      <p>Until Next CMA Final Exam</p>
+      <div class="stats-row">
+        <div class="stat"><span>8</span> Subjects</div>
+        <div class="stat"><span id="progress">0%</span> Progress</div>
+        <div class="stat"><span>4h</span> Daily Goal</div>
+      </div>
+      <blockquote>"Success is where preparation and opportunity meet." - Bobby Unser</blockquote>
+    </section>
+    <nav class="tabs">
+      <button id="home-tab" class="active">Home</button>
+      <button id="subjects-tab">Subjects</button>
+      <button id="materials-tab">Materials</button>
+      <button id="practice-tab">Practice</button>
+      <button id="planner-tab">Planner</button>
+      <button id="exam-tab">Exam Info</button>
+      <button id="tips-tab">Tips</button>
+    </nav>
+    <section id="tab-content"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
